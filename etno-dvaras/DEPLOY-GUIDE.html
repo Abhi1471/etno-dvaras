@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Etno Dvaras – Deployment Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Cormorant+Garamond:wght@600&display=swap" rel="stylesheet"/>
+<style>
+  :root { --oak: #2c1f0f; --amber: #c8852a; --linen: #f5f0e8; --smoke: #7a6f62; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Jost', sans-serif; background: #fff; color: var(--oak); line-height: 1.7; }
+  .header { background: var(--oak); color: var(--linen); padding: 3rem 4rem; }
+  .header h1 { font-family: 'Cormorant Garamond', serif; font-size: 2.6rem; margin-bottom: 0.4rem; }
+  .header p { font-size: 0.88rem; color: rgba(245,240,232,0.6); }
+  .content { max-width: 860px; margin: 0 auto; padding: 3rem 2rem; }
+  h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; margin: 2.5rem 0 1rem; border-bottom: 2px solid var(--amber); padding-bottom: 0.4rem; }
+  h3 { font-size: 1rem; font-weight: 500; margin: 1.5rem 0 0.5rem; color: var(--amber); letter-spacing: 0.05em; }
+  p, li { font-size: 0.9rem; color: var(--smoke); margin-bottom: 0.5rem; }
+  ul, ol { padding-left: 1.5rem; margin-bottom: 1rem; }
+  li { margin-bottom: 0.4rem; }
+  code { background: var(--linen); padding: 0.15rem 0.5rem; font-family: monospace; font-size: 0.85rem; color: var(--oak); border-radius: 3px; }
+  .step { background: var(--linen); border-left: 4px solid var(--amber); padding: 1.2rem 1.5rem; margin: 1rem 0; border-radius: 0 6px 6px 0; }
+  .step .num { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; color: var(--amber); font-weight: 600; }
+  .step strong { display: block; font-size: 0.9rem; font-weight: 500; margin-bottom: 0.3rem; color: var(--oak); }
+  .file-tree { background: #1a1008; color: #c8852a; padding: 1.4rem 1.8rem; border-radius: 6px; font-family: monospace; font-size: 0.85rem; line-height: 1.9; margin: 1rem 0; }
+  .file-tree .dir { color: #f5f0e8; }
+  .tag { display: inline-block; padding: 0.2rem 0.7rem; border-radius: 3px; font-size: 0.7rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; }
+  .tag-free { background: #e8f5e9; color: #2e7d32; }
+  .tag-easy { background: #fff8e1; color: #f57f17; }
+  .tag-rec { background: rgba(200,133,42,0.15); color: var(--amber); }
+  .option-block { border: 1px solid rgba(44,31,15,0.12); border-radius: 6px; padding: 1.5rem; margin: 1rem 0; }
+  .option-block h3 { margin-top: 0; }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.85rem; }
+  th { background: var(--oak); color: var(--linen); padding: 0.6rem 1rem; text-align: left; font-weight: 500; }
+  td { padding: 0.6rem 1rem; border-bottom: 1px solid rgba(44,31,15,0.1); }
+  tr:nth-child(even) td { background: var(--linen); }
+  .highlight { background: rgba(200,133,42,0.1); border: 1px solid rgba(200,133,42,0.3); border-radius: 6px; padding: 1rem 1.4rem; margin: 1rem 0; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Etno Dvaras Website</h1>
+  <p>Complete Deployment Guide — Step-by-step instructions for uploading and going live</p>
+</div>
+
+<div class="content">
+
+  <h2>📁 Your File Structure</h2>
+  <p>Your downloaded ZIP contains this structure. Every file has a purpose:</p>
+  <div class="file-tree">
+<span class="dir">etno-dvaras/</span>
+├── <span class="dir">index.html</span>          ← Homepage (start here)
+├── <span class="dir">css/</span>
+│   └── style.css           ← All visual styles
+├── <span class="dir">js/</span>
+│   └── main.js             ← Interactions &amp; animations
+├── <span class="dir">pages/</span>
+│   ├── menu.html           ← Full menu page
+│   ├── gallery.html        ← Photo gallery
+│   ├── about.html          ← Our Story page
+│   └── contact.html        ← Contact &amp; Reservations
+└── DEPLOY-GUIDE.html       ← This file
+  </div>
+
+  <div class="highlight">
+    <strong>🔑 The Golden Rule:</strong> <code>index.html</code> is always the homepage. Never rename it. Your hosting provider will automatically serve it when someone visits your domain.
+  </div>
+
+  <h2>🚀 Option A — Netlify (Recommended)</h2>
+  <p><span class="tag tag-free">Free</span> <span class="tag tag-easy">Easiest</span> <span class="tag tag-rec">Recommended</span></p>
+  <p>Netlify is the fastest way to get your site online. No technical knowledge needed.</p>
+
+  <div class="step"><span class="num">1</span><strong>Create a free Netlify account</strong>Go to <code>netlify.com</code> → click "Sign up" → use your email or Google account.</div>
+  <div class="step"><span class="num">2</span><strong>Prepare your files</strong>Make sure your <code>etno-dvaras</code> folder is extracted from the ZIP on your computer (not still inside the ZIP file).</div>
+  <div class="step"><span class="num">3</span><strong>Drag and drop to deploy</strong>In Netlify's dashboard, look for the section that says <em>"Want to deploy a new site without connecting to Git?"</em> — drag your entire <code>etno-dvaras</code> folder onto that area. Done.</div>
+  <div class="step"><span class="num">4</span><strong>Your site is live!</strong>Netlify gives you a URL like <code>magical-name-123456.netlify.app</code>. Your site works immediately.</div>
+  <div class="step"><span class="num">5</span><strong>Connect your own domain (optional)</strong>In Netlify → Site settings → Domain management → Add custom domain → type <code>etnodvaras.lt</code>. Netlify will guide you through pointing your domain.</div>
+
+  <h2>🐙 Option B — GitHub + Netlify (Best for Updates)</h2>
+  <p><span class="tag tag-free">Free</span> — Use this if you want to make future edits easily.</p>
+
+  <div class="step"><span class="num">1</span><strong>Create a GitHub account</strong>Go to <code>github.com</code> → Sign up for free.</div>
+  <div class="step"><span class="num">2</span><strong>Create a new repository</strong>Click the green "New" button → Name it <code>etno-dvaras</code> → Click "Create repository".</div>
+  <div class="step"><span class="num">3</span><strong>Upload your files</strong>On your new repo page, click "uploading an existing file" → drag all files from your <code>etno-dvaras</code> folder → click "Commit changes". <br/><em>Important: maintain the folder structure (css/, js/, pages/ must stay as folders).</em></div>
+  <div class="step"><span class="num">4</span><strong>Connect GitHub to Netlify</strong>In Netlify: "Add new site" → "Import an existing project" → "GitHub" → select your <code>etno-dvaras</code> repo → Deploy.</div>
+  <div class="step"><span class="num">5</span><strong>Auto-deploy on every edit</strong>Now whenever you edit a file on GitHub, your live website updates automatically within 30 seconds.</div>
+
+  <h2>⚡ Option C — Vercel</h2>
+  <p>Similar to Netlify, also free. Go to <code>vercel.com</code> → "Add New Project" → drag your folder or import from GitHub.</p>
+
+  <h2>🖥️ Option D — Traditional Web Hosting (cPanel)</h2>
+  <p>If you already have a hosting provider (like HostGator, Namecheap, or a Lithuanian host), use this method.</p>
+
+  <div class="step"><span class="num">1</span><strong>Log into your hosting control panel (cPanel)</strong>Your hosting provider sent you login details by email. Usually at <code>yourdomain.com/cpanel</code></div>
+  <div class="step"><span class="num">2</span><strong>Open File Manager</strong>In cPanel, find and click "File Manager".</div>
+  <div class="step"><span class="num">3</span><strong>Navigate to public_html</strong>Click on the <code>public_html</code> folder. This is where your website files go.</div>
+  <div class="step"><span class="num">4</span><strong>Upload your files</strong>Click "Upload" → upload all files from your <code>etno-dvaras</code> folder. Upload <code>index.html</code> directly into <code>public_html</code>. Create the subfolders <code>css/</code>, <code>js/</code>, and <code>pages/</code> and upload their contents into each.</div>
+  <div class="step"><span class="num">5</span><strong>Visit your domain</strong>Go to your domain (e.g. <code>etnodvaras.lt</code>) — your site is live!</div>
+
+  <h2>📋 File Upload Checklist</h2>
+  <table>
+    <tr><th>File</th><th>Goes where?</th><th>Critical?</th></tr>
+    <tr><td><code>index.html</code></td><td>Root / public_html</td><td>✅ Yes — this is your homepage</td></tr>
+    <tr><td><code>css/style.css</code></td><td>Inside a <code>css/</code> folder</td><td>✅ Yes — controls all design</td></tr>
+    <tr><td><code>js/main.js</code></td><td>Inside a <code>js/</code> folder</td><td>✅ Yes — controls interactions</td></tr>
+    <tr><td><code>pages/menu.html</code></td><td>Inside a <code>pages/</code> folder</td><td>✅ Yes</td></tr>
+    <tr><td><code>pages/gallery.html</code></td><td>Inside a <code>pages/</code> folder</td><td>✅ Yes</td></tr>
+    <tr><td><code>pages/about.html</code></td><td>Inside a <code>pages/</code> folder</td><td>✅ Yes</td></tr>
+    <tr><td><code>pages/contact.html</code></td><td>Inside a <code>pages/</code> folder</td><td>✅ Yes</td></tr>
+  </table>
+
+  <h2>✏️ How to Edit Your Website</h2>
+  <p>To change text, prices, or details — open any <code>.html</code> file in a text editor:</p>
+  <ul>
+    <li><strong>Windows:</strong> Right-click the file → "Open with" → Notepad or VS Code</li>
+    <li><strong>Mac:</strong> Right-click → Open with → TextEdit or VS Code</li>
+    <li><strong>Best free editor:</strong> Download <code>VS Code</code> from code.visualstudio.com — it highlights HTML clearly</li>
+  </ul>
+
+  <h3>Common edits:</h3>
+  <ul>
+    <li>Change a price: find the number in <code>pages/menu.html</code> and update it</li>
+    <li>Change opening hours: search for "12:00 am" in any .html file</li>
+    <li>Change phone number: search for "13688"</li>
+    <li>Add a new menu item: copy an existing <code>&lt;div class="menu-entry"&gt;...&lt;/div&gt;</code> block and update the text</li>
+  </ul>
+
+  <div class="highlight">
+    <strong>💡 Pro tip:</strong> Use <code>Ctrl+F</code> (Windows) or <code>Cmd+F</code> (Mac) in your text editor to search for specific text you want to change. Much faster than scrolling!
+  </div>
+
+  <h2>🌐 Connecting Your Domain (etnodvaras.lt)</h2>
+  <p>After deploying, connect your real domain:</p>
+  <ol>
+    <li>Log in to where you registered <code>etnodvaras.lt</code> (your domain registrar)</li>
+    <li>Find "DNS settings" or "Nameservers"</li>
+    <li>Your hosting/Netlify will give you nameserver addresses like <code>dns1.p01.nsone.net</code></li>
+    <li>Replace the existing nameservers with the new ones</li>
+    <li>Wait 1–24 hours for DNS to propagate worldwide</li>
+  </ol>
+
+  <h2>❓ Common Issues</h2>
+  <table>
+    <tr><th>Problem</th><th>Solution</th></tr>
+    <tr><td>Images not showing</td><td>The site uses Unsplash URLs — they require internet. Works fine when online.</td></tr>
+    <tr><td>CSS not loading</td><td>Check that <code>css/style.css</code> is in a folder called exactly <code>css</code></td></tr>
+    <tr><td>Links between pages broken</td><td>Make sure the <code>pages/</code> folder exists with all 4 HTML files inside</td></tr>
+    <tr><td>Site looks broken locally</td><td>Open via a browser — double-click <code>index.html</code> to preview</td></tr>
+    <tr><td>Reservation form not sending emails</td><td>Connect a service like Formspree.io (free) — see below</td></tr>
+  </table>
+
+  <h2>📧 Making the Reservation Form Send Real Emails</h2>
+  <div class="step"><span class="num">1</span><strong>Go to formspree.io and create a free account</strong></div>
+  <div class="step"><span class="num">2</span><strong>Create a new form</strong> — Formspree gives you a URL like <code>https://formspree.io/f/xabc1234</code></div>
+  <div class="step"><span class="num">3</span><strong>Open pages/contact.html</strong> and find the line: <code>&lt;form id="resForm"&gt;</code></div>
+  <div class="step"><span class="num">4</span><strong>Change it to:</strong> <code>&lt;form id="resForm" action="https://formspree.io/f/YOUR_ID" method="POST"&gt;</code></div>
+  <div class="step"><span class="num">5</span><strong>Done!</strong> Every reservation will now arrive in your email inbox.</div>
+
+  <p style="margin-top:3rem;text-align:center;font-size:0.78rem;color:var(--smoke)">Built for Etno Dvaras, Pilies g. 16, Vilnius · © 2026</p>
+</div>
+</body>
+</html>

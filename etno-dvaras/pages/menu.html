@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Menu – Etno Dvaras</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/style.css"/>
+</head>
+<body>
+
+<nav id="navbar">
+  <a href="../index.html" class="nav-logo">ETNO DVARAS</a>
+  <button class="nav-toggle" id="navToggle">☰</button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="menu.html" class="active">Menu</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="about.html">Our Story</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="contact.html#reserve" class="btn-nav">Reserve</a></li>
+  </ul>
+</nav>
+
+<section class="page-hero">
+  <div class="page-hero-bg">
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1400&q=80&auto=format&fit=crop" alt="Food table spread"/>
+    <div class="page-hero-overlay"></div>
+  </div>
+  <div class="page-hero-content">
+    <span class="label-tag">Traditional Lithuanian Cuisine</span>
+    <h1>Our Menu</h1>
+  </div>
+</section>
+
+<div style="background:var(--warm-white);padding:0 0 1rem;">
+  <div class="menu-nav">
+    <button class="menu-tab active" data-target="starters">Starters</button>
+    <button class="menu-tab" data-target="mains">Main Courses</button>
+    <button class="menu-tab" data-target="soups">Soups</button>
+    <button class="menu-tab" data-target="drinks">Drinks &amp; Tasting</button>
+    <button class="menu-tab" data-target="desserts">Desserts</button>
+  </div>
+</div>
+
+<!-- STARTERS -->
+<div id="starters" class="menu-section-content active">
+  <div class="menu-category reveal">
+    <h3>Cold Starters</h3>
+    <div class="menu-items-list">
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Herring with Potato</h4><p>Marinated Baltic herring, warm potato, pickled onion, dill</p></div><span class="menu-entry-price">€9</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Rye Bread Board</h4><p>House-baked dark rye, lard spread, smoked butter, pickles</p></div><span class="menu-entry-price">€5</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Smoked Eel</h4><p>Baltic smoked eel, horseradish cream, pumpernickel</p></div><span class="menu-entry-price">€13</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Countryside Platter</h4><p>Cured meats, aged cheeses, gherkins, rye crisps</p></div><span class="menu-entry-price">€16</span></div>
+    </div>
+  </div>
+  <div class="menu-category reveal">
+    <h3>Warm Starters</h3>
+    <div class="menu-items-list">
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Kibinai</h4><p>Karaite pastry pockets filled with lamb and onion</p></div><span class="menu-entry-price">€8</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Mushroom Crostini</h4><p>Forest mushrooms sautéed with garlic, thyme, on rye toast</p></div><span class="menu-entry-price">€7</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Fried Cheese Curds</h4><p>Golden curd cheese, cranberry jam, fresh herbs</p></div><span class="menu-entry-price">€8</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Bacon Buns (Šakočiai)</h4><p>Soft dough rolls with crispy bacon and spring onion</p></div><span class="menu-entry-price">€6</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- MAINS -->
+<div id="mains" class="menu-section-content">
+  <div class="menu-category reveal">
+    <h3>Lithuanian Classics</h3>
+    <div class="menu-items-list">
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Cepelinai (2 pcs)</h4><p>Potato dumplings, minced meat filling, mushroom sauce, sour cream</p></div><span class="menu-entry-price">€12</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Koldūnai</h4><p>Pan-fried dumplings, meat or mushroom, caramelised onion</p></div><span class="menu-entry-price">€11</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Kugelis</h4><p>Baked potato pudding, bacon, sour cream, cranberry sauce</p></div><span class="menu-entry-price">€10</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Blynai (Pancakes)</h4><p>Potato pancakes, smoked salmon or sour cream and dill</p></div><span class="menu-entry-price">€9</span></div>
+    </div>
+  </div>
+  <div class="menu-category reveal">
+    <h3>Grills &amp; Roasts</h3>
+    <div class="menu-items-list">
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Smoked Pork Ribs</h4><p>Slow-smoked ribs, roasted potato, kvass glaze, sauerkraut</p></div><span class="menu-entry-price">€18</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Grilled Pike-Perch</h4><p>Baltic zander fillet, dill butter sauce, roasted root vegetables</p></div><span class="menu-entry-price">€19</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Roast Duck Leg</h4><p>Confit duck, apple compote, braised cabbage, buckwheat</p></div><span class="menu-entry-price">€20</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Vegetarian Cepelinai</h4><p>Potato dumplings filled with curd cheese, mushroom ragout</p></div><span class="menu-entry-price">€10</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- SOUPS -->
+<div id="soups" class="menu-section-content">
+  <div class="menu-category reveal">
+    <h3>Soups &amp; Broths</h3>
+    <div class="menu-items-list">
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Šaltibarščiai</h4><p>Cold beet soup, boiled egg, cucumber, fresh dill — seasonal summer dish</p></div><span class="menu-entry-price">€7</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Mushroom Soup</h4><p>Wild forest mushroom broth, barley, sour cream, fresh parsley</p></div><span class="menu-entry-price">€8</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Šaltiena (Head Cheese Broth)</h4><p>Traditional pork broth with root vegetables and rye bread</p></div><span class="menu-entry-price">€9</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Beet Borscht</h4><p>Hearty hot beetroot soup, smoked sausage, potato, dill</p></div><span class="menu-entry-price">€8</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- DRINKS -->
+<div id="drinks" class="menu-section-content">
+  <div class="menu-category reveal">
+    <h3>Nastinka Tasting Sets</h3>
+    <div class="menu-items-list">
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Classic Set (5 infusions)</h4><p>House-made herbal nastinka liqueurs — honey, caraway, oak, amber, birch</p></div><span class="menu-entry-price">€16</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Premium Set (8 infusions)</h4><p>Extended tasting with seasonal and aged infusions</p></div><span class="menu-entry-price">€24</span></div>
+    </div>
+  </div>
+  <div class="menu-category reveal">
+    <h3>Traditional Drinks</h3>
+    <div class="menu-items-list">
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Gira (Kvass)</h4><p>House-fermented dark rye bread kvass, chilled</p></div><span class="menu-entry-price">€4</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Birch Sap</h4><p>Natural spring birch sap, lightly sparkling</p></div><span class="menu-entry-price">€5</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Lithuanian Craft Beer</h4><p>Seasonal rotating taps from local microbreweries</p></div><span class="menu-entry-price">€5</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Elderflower Lemonade</h4><p>House-made elderflower, mint, sparkling water</p></div><span class="menu-entry-price">€4</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- DESSERTS -->
+<div id="desserts" class="menu-section-content">
+  <div class="menu-category reveal">
+    <h3>Desserts</h3>
+    <div class="menu-items-list">
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Šakotis</h4><p>Traditional Lithuanian spit cake, vanilla cream, caramel drizzle</p></div><span class="menu-entry-price">€7</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Honey Cake</h4><p>Layered medutis honey cake, vanilla custard, walnuts</p></div><span class="menu-entry-price">€6</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Curd Doughnuts</h4><p>Warm curd cheese doughnuts, berry compote, powdered sugar</p></div><span class="menu-entry-price">€6</span></div>
+      <div class="menu-entry"><div class="menu-entry-left"><h4>Ice Cream (2 scoops)</h4><p>Seasonal housemade ice cream — ask your waiter for today's flavours</p></div><span class="menu-entry-price">€5</span></div>
+    </div>
+  </div>
+</div>
+
+<section class="cta-band" style="margin-top:2rem;">
+  <div class="cta-inner">
+    <h2>Ready to Dine?</h2>
+    <p>Book your table or call us at (0-656) 13688</p>
+    <a href="contact.html#reserve" class="btn-primary">Reserve a Table</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand"><p class="footer-logo">ETNO DVARAS</p><p>Authentic Lithuanian cuisine<br/>in the heart of Vilnius Old Town</p></div>
+    <div class="footer-links"><h4>Navigate</h4><ul><li><a href="../index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="about.html">Our Story</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div class="footer-contact"><h4>Find Us</h4><p>Pilies g. 16<br/>Vilnius, 01124<br/>Lithuania</p><p><a href="tel:+37065613688">(0-656) 13688</a></p></div>
+    <div class="footer-hours"><h4>Hours</h4><p>Monday – Sunday<br/>11:00 am – 12:00 am</p><span class="open-badge">Open Now</span></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 Etno Dvaras · Vilnius · All rights reserved</p></div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
